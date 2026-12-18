@@ -1,0 +1,12 @@
+[
+    {
+        "name": "ak47",
+        "quantity": 1,
+        "essential": false
+    },
+    {
+        "name": "medkit",
+        "quantity": 10,
+        "essential": false
+    }
+]

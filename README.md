@@ -82,12 +82,12 @@ The stash should contain exactly two entries with **8 medkits** and **10 bandage
 
 - [x] Combine items with the same name into a single stack.
 - [x] Prevent using more units than the stash contains.
-- [ ] Reject negative quantities.
+- [x] Reject negative quantities.
 - [x] Display essential items in red when fewer than three units remain.
 - [x] Ask for confirmation before removing an entire stack.
-- [ ] Handle invalid commands and arguments without crashing.
-- [ ] Save and reload the inventory between sessions.
-- [ ] Renumber item IDs after removing a stack.
+- [x] Handle invalid commands and arguments without crashing.
+- [x] Save and reload the inventory between sessions.
+- [x] Renumber item IDs after removing a stack.
 
 ## Python review
 
