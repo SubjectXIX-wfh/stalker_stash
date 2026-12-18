@@ -1,12 +1,12 @@
 [
     {
-        "name": "ak47",
+        "name": "medkit",
         "quantity": 1,
-        "essential": false
+        "essential": true
     },
     {
-        "name": "medkit",
-        "quantity": 10,
+        "name": "vodka",
+        "quantity": 20,
         "essential": false
     }
 ]
