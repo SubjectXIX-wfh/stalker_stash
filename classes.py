@@ -63,9 +63,16 @@ class Stash():
 
     def list_items(self):
         print(f"=================================={self.name}'s Stash==================================")
-        for item in self.stash:
+        print(f"{'ID':^15}{'ITEM':^15}{'QUANTITY':^15}")
+        for index, item in enumerate(self.stash):
+            self.total += item.quantity
             if item.quantity <= 3 and item.favorited == True:
-                print(f"{colors.RED}{item.name}: {item.quantity}{colors.RESET}")
+                print(f"{colors.RED}{index+1:^15}{item.name:^15}{item.quantity:^15}{colors.RESET}")
+            elif item.favorited == True:
+                print(f"{colors.YELLOW}{index+1:^15}{item.name:^15}{item.quantity:^15}{colors.RESET}")
             else:
-                print(f"{item.name}: {item.quantity}")
+                print(f"{index+1:^15}{item.name:^15}{item.quantity:^15}")
+
+        print(f"Total: {self.total}")
         print("==================================END OF LIST======================================")
+        self.total = 0

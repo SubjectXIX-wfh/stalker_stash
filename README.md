@@ -84,7 +84,7 @@ The stash should contain exactly two entries with **8 medkits** and **10 bandage
 - [x] Prevent using more units than the stash contains.
 - [ ] Reject negative quantities.
 - [x] Display essential items in red when fewer than three units remain.
-- [ ] Ask for confirmation before removing an entire stack.
+- [x] Ask for confirmation before removing an entire stack.
 - [ ] Handle invalid commands and arguments without crashing.
 - [ ] Save and reload the inventory between sessions.
 - [ ] Renumber item IDs after removing a stack.
